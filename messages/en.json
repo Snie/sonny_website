@@ -167,5 +167,11 @@
 			"title": "Tennis & Snowboard",
 			"body": "Experienced freerider, backcountry preferred — Zermatt, Saas Fee, Laax. Fresh powder on Swiss mountains delivers a sense of freedom that's hard to explain and pointless to resist. Tennis since childhood, decade-long hiatus, currently removing the rust. One of the few sports where excuses are structurally impossible: you, the ball, and your own mind. No teammates to blame — only self-control and discipline bring victory."
 		}
+	},
+	"notFound": {
+		"title": "Page not found",
+		"heading": "Page not found",
+		"description": "The page you're looking for doesn't exist or has moved.",
+		"backHome": "Back to home"
 	}
 }

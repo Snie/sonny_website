@@ -167,5 +167,11 @@
 			"title": "Tennis & Snowboard",
 			"body": "Freerider appassionato, fuoripista di preferenza — Zermatt, Saas-Fee, Laax. La neve fresca sulle montagne svizzere regala una libertà che non si spiega e a cui non si resiste. Tennis fin da bambino, dieci anni di pausa, attualmente in fase di sgrugginatura. Uno dei pochi sport dove le scuse non reggono: solo tu, la palla e la tua testa. Nessun compagno a cui dare la colpa — vince solo chi ha disciplina."
 		}
+	},
+	"notFound": {
+		"title": "Pagina non trovata",
+		"heading": "Pagina non trovata",
+		"description": "La pagina che cerchi non esiste o è stata spostata.",
+		"backHome": "Torna alla home"
 	}
 }

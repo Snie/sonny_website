@@ -167,5 +167,11 @@
 			"title": "Tennis & Snowboard",
 			"body": "Freerider passionné, hors-piste de préférence — Zermatt, Saas-Fee, Laax. La poudreuse fraîche dans les Alpes suisses offre un sentiment de liberté qu'on ne peut ni expliquer ni refuser. Tennis depuis l'enfance, dix ans de pause, en plein dérouillage. Un des rares sports où les excuses ne marchent pas : juste toi, la balle et ta tête. Personne d'autre à blâmer — seule la discipline fait la différence."
 		}
+	},
+	"notFound": {
+		"title": "Page introuvable",
+		"heading": "Page introuvable",
+		"description": "La page que vous cherchez n'existe pas ou a été déplacée.",
+		"backHome": "Retour à l'accueil"
 	}
 }

@@ -167,5 +167,11 @@
 			"title": "Tennis & Snowboard",
 			"body": "Leidenschaftlicher Freerider, am liebsten abseits der Piste — Zermatt, Saas-Fee, Laax. Frischer Pulverschnee in den Schweizer Bergen schenkt eine Freiheit, die man nicht erklären kann und der man nicht widerstehen will. Tennis seit Kindesbeinen, zehn Jahre Pause, derzeit am Rost kratzen. Einer der wenigen Sports, in denen Ausreden nicht funktionieren: nur du, der Ball und dein eigener Kopf. Kein Team, dem man die Schuld schieben kann — nur Selbstdisziplin bringt den Sieg."
 		}
+	},
+	"notFound": {
+		"title": "Seite nicht gefunden",
+		"heading": "Seite nicht gefunden",
+		"description": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+		"backHome": "Zur Startseite"
 	}
 }
