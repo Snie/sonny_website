@@ -26,15 +26,20 @@ export interface AcademicEntry {
 	description: string;
 }
 
-/** A single education entry (`education.entries[]`). */
+/**
+ * A single education entry (`education.entries[]`): a degree or a certification.
+ * Degree-only fields are optional so certifications can omit them.
+ */
 export interface EducationEntry {
 	degree: string;
 	institution: string;
-	city: string;
+	city?: string;
 	period: string;
-	grade: string;
-	specialisation: string;
-	thesis: string;
+	grade?: string;
+	specialisation?: string;
+	thesis?: string;
+	/** Public verification link (e.g. a certification badge). */
+	url?: string;
 }
 
 function isRecord(value: unknown): value is Record<string, unknown> {
