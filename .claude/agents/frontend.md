@@ -16,7 +16,7 @@ mcpServers:
   - context7:
       type: stdio
       command: npx
-      args: ["@upstash/context7-mcp@latest"]
+      args: ["@upstash/context7-mcp@4.8.0"]
 color: cyan
 ---
 
