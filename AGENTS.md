@@ -39,6 +39,7 @@ see drift; refresh cadence is in `docs/development.md`.
 │   │   ├── page.tsx              # Home page (ProfilePage JSON-LD)
 │   │   ├── opengraph-image.tsx   # Per-locale OG image (SSG via generateStaticParams)
 │   │   └── twitter-image.tsx     # Twitter card image (re-exports OG)
+│   ├── global-not-found.tsx      # 404 for unmatched URLs and unknown locales
 │   ├── sitemap.ts                # Locale-aware sitemap (/sitemap.xml)
 │   ├── robots.ts                 # robots directives (/robots.txt)
 │   ├── manifest.ts               # PWA manifest (/manifest.webmanifest)
@@ -77,6 +78,7 @@ see drift; refresh cadence is in `docs/development.md`.
 ├── next.config.ts                # Next.js configuration
 ├── tsconfig.json                 # TypeScript configuration
 ├── biome.json                    # Biome linter/formatter configuration
+├── bunfig.toml                   # Bun install config (14-day minimum release age)
 ├── package.json                  # Dependencies and scripts
 └── proxy.ts                      # Next.js 16 proxy (i18n routing middleware via next-intl)
 ```
