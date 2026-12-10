@@ -1,0 +1,4 @@
+[install]
+# Supply-chain guard: only resolve package versions (direct and transitive) published at least
+# 14 days ago. Matches the Dependabot cooldown in .github/dependabot.yml.
+minimumReleaseAge = 1209600 # seconds (14 days)
