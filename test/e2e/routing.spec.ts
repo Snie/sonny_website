@@ -9,7 +9,7 @@ test.describe("Locale routing", () => {
 		});
 	}
 
-	for (const path of ["/xx", "/.env", "/en-US", "/xx/opengraph-image"]) {
+	for (const path of ["/xx", "/.env", "/en-US"]) {
 		test(`${path} returns the 404 page`, async ({ page }) => {
 			const response = await page.goto(path);
 			expect(response?.status()).toBe(404);
@@ -17,6 +17,19 @@ test.describe("Locale routing", () => {
 			await expect(page.locator("html")).toHaveAttribute("lang", "en");
 		});
 	}
+
+	for (const path of ["/xx/opengraph-image", "/xx/twitter-image"]) {
+		test(`${path} returns 404`, async ({ request }) => {
+			const response = await request.get(path);
+			expect(response.status()).toBe(404);
+		});
+	}
+
+	test("/en/opengraph-image still renders", async ({ request }) => {
+		const response = await request.get("/en/opengraph-image");
+		expect(response.status()).toBe(200);
+		expect(response.headers()["content-type"]).toContain("image/png");
+	});
 
 	test("404 page links back to the home page", async ({ page }) => {
 		await page.goto("/xx");
