@@ -57,7 +57,14 @@
 	},
 	"education": {
 		"heading": "Education",
+		"verifyCredential": "Verify credential",
 		"entries": [
+			{
+				"degree": "iSAQB® Certified Professional for Software Architecture - Foundation Level (CPSA-F)",
+				"institution": "Certible GmbH",
+				"period": "2026",
+				"url": "https://www.certible.com/badge/0b432508-8715-43a7-9af9-615ac9211d34/"
+			},
 			{
 				"degree": "M.Sc Master of Science in Informatics",
 				"institution": "Università della Svizzera italiana (USI)",

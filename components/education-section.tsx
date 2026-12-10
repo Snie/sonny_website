@@ -1,5 +1,6 @@
 "use client";
 
+import { ExternalLink } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { ContentSection } from "@/components/ui/content-section";
@@ -20,27 +21,48 @@ export function EducationSection() {
 							<CardDescription>
 								<div className="space-y-1 mt-2">
 									<div className="font-medium text-foreground/80">{entry.institution}</div>
-									<div className="text-sm">{entry.city}</div>
+									{entry.city && <div className="text-sm">{entry.city}</div>}
 									<div className="text-sm">{entry.period}</div>
 								</div>
 							</CardDescription>
 						</CardHeader>
 						<CardContent className="flex-1">
 							<div className="space-y-2">
-								<div>
-									<span className="text-sm font-medium text-muted-foreground">Grade: </span>
-									<span className="text-sm text-foreground">{entry.grade}</span>
-								</div>
-								<div>
-									<span className="text-sm font-medium text-muted-foreground">
-										Specialisation:{" "}
-									</span>
-									<span className="text-sm text-foreground">{entry.specialisation}</span>
-								</div>
-								<div>
-									<span className="text-sm font-medium text-muted-foreground">Thesis: </span>
-									<span className="text-sm text-foreground">{entry.thesis}</span>
-								</div>
+								{entry.grade && (
+									<div>
+										<span className="text-sm font-medium text-muted-foreground">Grade: </span>
+										<span className="text-sm text-foreground">{entry.grade}</span>
+									</div>
+								)}
+								{entry.specialisation && (
+									<div>
+										<span className="text-sm font-medium text-muted-foreground">
+											Specialisation:{" "}
+										</span>
+										<span className="text-sm text-foreground">{entry.specialisation}</span>
+									</div>
+								)}
+								{entry.thesis && (
+									<div>
+										<span className="text-sm font-medium text-muted-foreground">Thesis: </span>
+										<span className="text-sm text-foreground">{entry.thesis}</span>
+									</div>
+								)}
+								{entry.url && (
+									<a
+										href={entry.url}
+										target="_blank"
+										rel="noopener noreferrer"
+										className="group inline-flex items-center gap-1.5 text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
+									>
+										{t("verifyCredential")}
+										<ExternalLink
+											aria-hidden="true"
+											className="w-4 h-4 shrink-0 opacity-60 transition-opacity group-hover:opacity-100"
+											style={{ color: "var(--icons-primary)" }}
+										/>
+									</a>
+								)}
 							</div>
 						</CardContent>
 					</Card>
