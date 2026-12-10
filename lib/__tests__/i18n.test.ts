@@ -18,6 +18,7 @@ const expectedKeys = [
 	"skills",
 	"elsewhere",
 	"authorNote",
+	"notFound",
 ];
 
 describe("i18n", () => {

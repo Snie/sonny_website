@@ -31,7 +31,11 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+	// Don't let `next dev` inject its managed block into the hand-maintained AGENTS.md.
+	agentRules: false,
 	experimental: {
+		// Serve app/global-not-found.tsx for unmatched URLs (e.g. unknown locale segments).
+		globalNotFound: true,
 		optimizePackageImports: ["lucide-react", "react-icons", "framer-motion", "@base-ui/react"],
 	},
 	images: {

@@ -57,7 +57,14 @@
 	},
 	"education": {
 		"heading": "Formation",
+		"verifyCredential": "Vérifier la certification",
 		"entries": [
+			{
+				"degree": "iSAQB® Certified Professional for Software Architecture - Foundation Level (CPSA-F)",
+				"institution": "Certible GmbH",
+				"period": "2026",
+				"url": "https://www.certible.com/badge/0b432508-8715-43a7-9af9-615ac9211d34/"
+			},
 			{
 				"degree": "M.Sc. Master of Science en Informatique",
 				"institution": "Università della Svizzera italiana (USI)",
@@ -167,5 +174,11 @@
 			"title": "Tennis & Snowboard",
 			"body": "Freerider passionné, hors-piste de préférence — Zermatt, Saas-Fee, Laax. La poudreuse fraîche dans les Alpes suisses offre un sentiment de liberté qu'on ne peut ni expliquer ni refuser. Tennis depuis l'enfance, dix ans de pause, en plein dérouillage. Un des rares sports où les excuses ne marchent pas : juste toi, la balle et ta tête. Personne d'autre à blâmer — seule la discipline fait la différence."
 		}
+	},
+	"notFound": {
+		"title": "Page introuvable",
+		"heading": "Page introuvable",
+		"description": "La page que vous cherchez n'existe pas ou a été déplacée.",
+		"backHome": "Retour à l'accueil"
 	}
 }
