@@ -1,3 +1,20 @@
+## [1.6.0](https://github.com/Snie/sonny_website/compare/v1.5.2...v1.6.0) (2026-12-10)
+
+### Features
+
+* **education:** add iSAQB CPSA Foundation Level certification ([3852b45](https://github.com/Snie/sonny_website/commit/3852b4541f8041df1170bff658742e49b3bfecd4))
+
+### Bug Fixes
+
+* **i18n:** return 404 for unknown locale segments ([c767689](https://github.com/Snie/sonny_website/commit/c7676899db8914f8d3f16fc36cf3cc9b09fadb38))
+* **seo:** return 404 for unknown locales in OG and Twitter image routes ([1e20174](https://github.com/Snie/sonny_website/commit/1e201747c7bab1da06fd9fef18fdb711292ca012))
+
+### Security
+
+* **ci:** harden GitHub Actions workflows ([5feac1d](https://github.com/Snie/sonny_website/commit/5feac1db05d7beb4fd4cc4cec918ed391d1800cf))
+* **config:** pin Context7 MCP server to 4.8.0 ([af79b3b](https://github.com/Snie/sonny_website/commit/af79b3bd0b7fc012583a872c04513f502ce6a5da))
+* **deps:** enforce 14-day minimum release age and refresh dependencies ([6fddebb](https://github.com/Snie/sonny_website/commit/6fddebb586b90d3c4ffc9927bcc662f635d111a1))
+
 ## [1.5.2](https://github.com/Snie/sonny_website/compare/v1.5.1...v1.5.2) (2026-11-16)
 
 ### Bug Fixes
